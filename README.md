@@ -1,6 +1,6 @@
 # Gene expression in breast tumours and paired normal tissue (GSE15852)
 
-**BS Final Year Project ()**
+**BS Final Year Project**
 
 ## Question
 Which genes and pathways differ between breast tumour and normal tissue from the same patient?
