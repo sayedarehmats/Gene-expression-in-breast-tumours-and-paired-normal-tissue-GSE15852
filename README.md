@@ -43,5 +43,3 @@ Significant = adjusted p < 0.05 and at least 2-fold change.
 
 ## Tools
 Python (pandas 2.2.3, GEOparse 2.0.4, gseapy 1.3.2, scikit-learn, matplotlib, seaborn), R 4.5.3 (limma 3.68.5)
-
-I used AI tools to help write the code and explanations. I ran the analysis in Google Colab.
