@@ -38,7 +38,7 @@ Significant = adjusted p < 0.05 and at least 2-fold change.
 - No laboratory validation
 
 ## Files
-- `GSE15852_paired.ipynb`: full analysis
+- `GSE15852-breast-cancer-paired.ipynb`: full analysis
 - `results/`: tables and figures
 
 ## Tools
